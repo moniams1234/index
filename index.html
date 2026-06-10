@@ -49,12 +49,64 @@
       <div class="container">
         <h2>Podstawowe komendy Gita</h2>
         <ol class="command-list">
-          <li><code>git init</code> - utworzenie nowego repozytorium</li>
-          <li><code>git status</code> - sprawdzenie stanu plikow</li>
-          <li><code>git add .</code> - dodanie zmian do poczekalni</li>
-          <li><code>git commit -m "opis"</code> - zapisanie commita</li>
-          <li><code>git log</code> - przegladanie historii</li>
-          <li><code>git push</code> - wyslanie zmian na zdalne repozytorium</li>
+          <li>
+            <code>git init</code> - utworzenie nowego repozytorium
+            <pre><code>$ git init
+Initialized empty Git repository in /projekt/.git/</code></pre>
+          </li>
+          <li>
+            <code>git clone</code> - sklonowanie istniejacego repozytorium
+            <pre><code>$ git clone https://github.com/user/repo.git
+Cloning into 'repo'...</code></pre>
+          </li>
+          <li>
+            <code>git status</code> - sprawdzenie stanu plikow
+            <pre><code>$ git status
+On branch main
+Changes not staged for commit:
+  modified:   index.html</code></pre>
+          </li>
+          <li>
+            <code>git add</code> - dodanie zmian do poczekalni
+            <pre><code>$ git add index.html
+$ git add .</code></pre>
+          </li>
+          <li>
+            <code>git commit -m "opis"</code> - zapisanie commita
+            <pre><code>$ git commit -m "dodaj sekcje komend"
+[main 1a2b3c4] dodaj sekcje komend
+ 1 file changed, 10 insertions(+)</code></pre>
+          </li>
+          <li>
+            <code>git log</code> - przegladanie historii
+            <pre><code>$ git log --oneline
+1a2b3c4 dodaj sekcje komend
+56f37ab zmiana koloru tla glownego na szary</code></pre>
+          </li>
+          <li>
+            <code>git diff</code> - podglad roznic w plikach
+            <pre><code>$ git diff
+- &lt;p&gt;stary tekst&lt;/p&gt;
++ &lt;p&gt;nowy tekst&lt;/p&gt;</code></pre>
+          </li>
+          <li>
+            <code>git branch</code> - praca z galeziami
+            <pre><code>$ git branch
+* main
+  nowabranch
+$ git branch funkcja-x</code></pre>
+          </li>
+          <li>
+            <code>git checkout</code> - przelaczanie galezi
+            <pre><code>$ git checkout funkcja-x
+Switched to branch 'funkcja-x'</code></pre>
+          </li>
+          <li>
+            <code>git push</code> - wyslanie zmian na zdalne repozytorium
+            <pre><code>$ git push origin main
+To github.com:user/repo.git
+   56f37ab..1a2b3c4  main -&gt; main</code></pre>
+          </li>
         </ol>
       </div>
     </section>
